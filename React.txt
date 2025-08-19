@@ -1,0 +1,143 @@
+==> What id REACTJS ?
+Reactjs => is a js library for building user interface
+develop and maintain by fb
+React allows develop to create large web application that can change data, without reloading the page 
+
+==> Features of ReactJS 
+JSX => React uses JSX javaScript XML, which allows html to be written inside js code
+components => React is based on reusable components, make  code easier to manage and scale 
+virtual DOM => React uses a VDOM to optimize rendering and improve performance
+Unidirectional Data Flow =>
+Declarative =>
+Hooks => Hooks are functions that let you state and other React Features in functions components
+
+<> </> => frackment
+export => to share all the page 
+
+const App=()=>{
+    return(
+        <div>
+        <h1>app is a first function component</h1>
+        <p>paral</p>
+        </div>
+    )
+}
+
+class App extends component{
+    render(){
+        return(
+        <div>App</div>
+        )
+    }
+}
+
+class App extends component{
+    render(){
+        return(
+        <div>Header</div>
+        )
+    }
+}
+INLINE =>
+
+import logo from './logo.svg';
+import './App.css';
+import Header from './Header';
+import Footer from './Footer';
+import'./App.css'
+
+function App() {
+  return (
+ <div>
+  <h1>App</h1>
+  <Header/>
+  <Footer/>
+ </div>
+  );
+}
+
+=>
+import React from 'react'
+
+function Footer() {
+  return (
+    <div>
+      <p style={{backgroundColor:'black',padding:'10px',color:'white'}} >DOBBY</p>
+    </div>
+  )
+}
+
+export default Footer
+
+=>
+import React from 'react'
+
+function Header () {
+  const ab={
+    listStyleType:'none',
+    margin:'0px',
+    padding:'0px',
+    display:'inline-block',
+    backgroundColor:'blue'
+  }
+  return (
+    <div>
+      <ul style={ab}>
+        <li>Man</li>
+        <li>Woman</li>
+      </ul>
+    </div>
+  )
+}
+
+export default Header
+
+=>
+import React from 'react'
+
+function Footer(name,age) {
+  return (
+    <div>
+      <p style={{backgroundColor:'black',padding:'10px',color:'white'}} >Name {name}</p>
+      <p style={{backgroundColor:'black',padding:'10px',color:'white'}} >Age {age}</p>
+    </div>
+  )
+}
+
+export default Footer
+
+=> rafce
+
+=>
+import logo from './logo.svg';
+import './App.css';
+import Header from './Header';
+import Footer from './Footer';
+import'./App.css'
+
+function App() {
+  return (
+ <div>
+  <Footer name="abc" age="21" />
+  <Footer name="abc" />
+ </div>
+  );
+}
+
+export default App;
+
+=>
+function Footer({name,age}) {
+  return (
+    <div>
+      <p style={{backgroundColor:'black',padding:'10px',color:'white'}} >Name {name}</p>
+      <p style={{backgroundColor:'black',padding:'10px',color:'white'}} >Age {age}</p>
+    </div>
+  )
+}
+
+export default Footer
+
+useState=> they store the veriable and its also to use to changethe veriable 
+
+=>
